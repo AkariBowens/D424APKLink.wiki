@@ -7,22 +7,22 @@
 &nbsp;&nbsp;&nbsp;a) Usernames are no more than 16 characters and no less than 4. Passwords are no more than 16 characters and no less than 6. 
 5. This will navigate you to an empty Terms List page.
 
-[Login Page Photo]
+![Login Page Screenshot](Images/LoginPageSC(Pg1).png)  
 
 ## Terms List – No terms added
 1. To add a new term, press the “Add Term” button.
 2. This opens a view to add terms, titled “Term Add.”
 
-[Empty Terms List Photo]
+![Terms List Page](Images/TermsList(Good).png)
 
 ## Term Add
 1. Insert a term name. Start date and end date use date pickers. Clicking either date field will open a date picker.  
 &nbsp;&nbsp;&nbsp;a)To learn how to use the date picker. Navigate to the section in the user guide titled “Date Picker.”
-3. Click “Save” if you want to make a new term. Click “Cancel” if you want to cancel adding a term.  
-&nbsp;&nbsp;&nbsp;a) Adding a term allows you to add classes to it later.
+3. Click “Save” if you want to make a new term. Click “Cancel” if you want to cancel adding a term.    
+&nbsp;&nbsp;&nbsp;a) Adding a term allows you to add classes to it later.  
 &nbsp;&nbsp;&nbsp;b) Both options return you to the “Terms List” page.
 
-[Add Term Photo]
+![Add Term Page](Images/TermAdd(Pg3).png)
 
 ## Terms List – With terms added
 1. When at least one term has been added, press the added term of your choice.
@@ -39,7 +39,7 @@
 &nbsp;&nbsp;&nbsp;b) Confirm by pressing “Yes.”   
 &nbsp;&nbsp;&nbsp;c) Stop the deletion process by pressing “No.”  
 
-[Edit Term]
+![Edit Term Page](Images/TermEdit.png)
 
 ## Add Course 
 1. To add a course, input the desired information into the corresponding field and press “Save.” The start and date fields use a date picker. The status field uses a picker.  
@@ -48,7 +48,7 @@
 2. Toggling notifications sets alerts for the course start and end dates. Notifications are sent to your mobile device.
 3. To cancel adding a course press “Cancel” or press the back arrow. This will return you to the Term Edit page
 
-[Add Course photo]
+![Add Course Page](Images/AddCourse.png)
 
 ## Term Edit – With courses added
 1. When at least one course has been added, press the desired course.
@@ -67,7 +67,7 @@
 5. To add an assessment:  
 &nbsp;&nbsp;&nbsp;a) Press the “Add Assessment” button. Navigate to the section in the user guide titled “Add Assessment.”
 
-[Edit Course Photo]
+![Edit Course Page](Images/EditCourse.png)
 
 ## Add Assessment
 1. To add an assessment, input the information you want to give it, then press “Save.” To cancel adding an assessment and return to the previous page, press “Cancel.”  
@@ -76,7 +76,7 @@
 &nbsp;&nbsp;&nbsp;c) Input the answer that corresponds to the assessment you are adding.  
 2. Toggling notifications sets alerts for the assessment start and end dated. Notifications are sent to your mobile device.
 
-[Add Assessment Photo]
+![Add Assessment Page](Images/AddAssessment(Changed).png)
 
 ## Course Edit – With assessments added
 1. When at least one assessment has been added, press the desired assessment.
@@ -87,17 +87,18 @@
 2. Edit the field you want to change and press “Save” to keep the changes. Press “Cancel” to return to the previous page.
 3. To delete the assessment, press “Delete.” A confirmation window will pop up. Press “Yes” if you want to continue deleting. Press “No” if you want to cancel the deletion.
 
-[Edit Assessment Photo]
+![Edit Assessment Page](Images/EditAssessment.png)
 
 ## Course Schedule
 1. To view your course schedule, navigate to the Terms List page and press “View Schedule.”
 2. The page will open with all the courses you have added. You can use the search bar to search for courses by name and the list will update as you input characters.  
 &nbsp;&nbsp;&nbsp;a) To clear the search bar, press backspace on your mobile device’s on-screen keyboard or press the “X” at the end of the search bar.
 	
-[Course Schedule Photo)
-
+![Course Schedule Page](Images/CourseSchedule.png)
 
 ## Date Picker – How to use
 1. To use a date picker, navigate to the month and year you want to choose with the arrows.
 2. Select the day of the year and press “OK” to continue with that date. Press “Cancel’ if you want to exit the date picker.
-[Date Picker Photo]
+
+![Date Picker Example](Images/DatePicker(Pg4).png)
+
