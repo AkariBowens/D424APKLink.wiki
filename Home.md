@@ -1,5 +1,3 @@
-Welcome to the DegreePath wiki!
-
 # 🎓 Welcome to the DegreePath Wiki
 
 **DegreePath** is a cross-platform academic planning app built with **.NET MAUI 8**, created as part of my Software Engineering Capstone at Western Governors University.
