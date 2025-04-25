@@ -1,1 +1,1 @@
-Welcome to the D424APKLink wiki!
+Welcome to the DegreePath wiki!
